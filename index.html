@@ -3,57 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Online Banking — Secure Digital Banking</title>
-<meta name="description" content="Open an account, check your balance, deposit, withdraw and transfer money securely online.">
+<title>Naser Bank Demo — Student Banking Project (Demo, Not a Real Bank)</title>
+<meta name="description" content="Naser Bank Demo is a student educational project. Demo only — not a real bank, no real money, do not enter real banking credentials.">
 <link rel="icon" href="images/icon.png">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#0f2040;background:#f6f8fc}a{text-decoration:none;color:inherit}
+.demo-banner{background:#f59e0b;color:#451a03;text-align:center;font-weight:900;padding:12px 16px;font-size:15px}
 .nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);box-shadow:0 4px 24px rgba(15,32,64,.08)}
 .logo{font-size:24px;font-weight:900;color:#063b8f}.logo span{color:#00a86b}.links{display:flex;gap:22px;align-items:center;font-weight:650}.btn{display:inline-block;border:0;cursor:pointer;padding:12px 20px;border-radius:999px;background:#063b8f;color:#fff;font-weight:800;box-shadow:0 8px 20px rgba(6,59,143,.25)}.btn.green{background:#00a86b}.btn.light{background:#fff;color:#063b8f}.btn:disabled{opacity:.6}
-.hero{padding:72px 6vw 84px;background:radial-gradient(circle at 85% 15%,rgba(0,216,151,.45),transparent 32%),linear-gradient(135deg,#041b4d,#063b8f 55%,#0077b6);color:#fff}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;max-width:1240px;margin:auto}.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:#7ef0c1;font-weight:900;font-size:13px}h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:16px 0}h2{font-size:36px;margin:0 0 14px}.lead{font-size:19px;line-height:1.65;color:#dbeafe;max-width:650px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.hero{padding:64px 6vw 80px;background:radial-gradient(circle at 85% 15%,rgba(0,216,151,.45),transparent 32%),linear-gradient(135deg,#041b4d,#063b8f 55%,#0077b6);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;max-width:1240px;margin:auto}.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:#7ef0c1;font-weight:900;font-size:13px}h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin:16px 0}h2{font-size:36px;margin:0 0 14px}.lead{font-size:19px;line-height:1.65;color:#dbeafe;max-width:650px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
 .card{background:#fff;border-radius:24px;padding:28px;box-shadow:0 20px 50px rgba(15,32,64,.12)}.bank-card{background:linear-gradient(135deg,#00a86b,#063b8f);color:#fff;transform:rotate(-2deg)}.bank-card .num{font-size:26px;letter-spacing:.12em;margin:38px 0}.muted{color:#64748b}.hero .muted{color:#bfdbfe}
-section{padding:72px 6vw}.wrap{max-width:1240px;margin:auto}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.icon{font-size:34px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}.stat b{font-size:34px;color:#063b8f;display:block}
+section{padding:64px 6vw}.wrap{max-width:1240px;margin:auto}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.icon{font-size:34px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}.stat b{font-size:32px;color:#063b8f;display:block}
 .team{background:#eef6ff}.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#063b8f;color:#fff;font-size:26px;font-weight:900;margin-bottom:14px}
 .view{display:none}.view.active{display:block}.form-wrap{max-width:520px;margin:auto}.field{margin:16px 0}.field label{font-weight:750;display:block;margin-bottom:7px}.field input{width:100%;padding:14px 16px;border:1.5px solid #cbd5e1;border-radius:14px;font-size:16px}.msg{padding:14px;border-radius:14px;margin:16px 0;display:none}.msg.error{display:block;background:#fee2e2;color:#991b1b}.msg.ok{display:block;background:#dcfce7;color:#166534}
 .balance{font-size:46px;font-weight:950;color:#063b8f}.table{width:100%;border-collapse:collapse}.table th,.table td{padding:12px;border-bottom:1px solid #e2e8f0;text-align:left}.pos{color:#00875a;font-weight:800}.neg{color:#dc2626;font-weight:800}.small{padding:8px 13px;font-size:14px}
-footer{background:#041b4d;color:#dbeafe;padding:42px 6vw;text-align:center}
+footer{background:#041b4d;color:#dbeafe;padding:42px 6vw;text-align:center;line-height:1.7}
 @media(max-width:850px){.hero-grid,.grid,.stats{grid-template-columns:1fr}.links a:not(.btn){display:none}.table{font-size:13px}}
 </style>
 </head>
 <body>
-<header class="nav"><a class="logo" href="/">Online<span>Banking</span></a><nav class="links"><a href="/#services">Services</a><a href="/#team">Developer Team</a><a href="/admin">Admin</a><span id="navAuth"><a href="/login">Log in</a> <a class="btn green" href="/register">Open account</a></span></nav></header>
+<div class="demo-banner">⚠️ DEMO PROJECT — Naser Bank Demo is a student educational project. It is NOT a real bank. No real money is involved. Do not enter real banking credentials or personal financial information.</div>
+<header class="nav"><a class="logo" href="/">Naser Bank <span>Demo</span></a><nav class="links"><a href="/#features">Project features</a><a href="/#team">Developer Team</a><a href="/admin">Demo admin</a><span id="navAuth"><a href="/login">Demo log in</a> <a class="btn green" href="/register">Create demo account</a></span></nav></header>
 <main id="home" class="view">
-<div class="hero"><div class="hero-grid"><div><div class="eyebrow">Secure • Fast • 24/7 Digital Banking</div><h1>Your money,<br>beautifully under control.</h1><p class="lead">Open a free account in minutes, receive a ৳1,000 welcome bonus, check your balance, deposit, withdraw and transfer money — all from one polished dashboard.</p><div class="actions"><a class="btn green" href="/register">Create free account →</a><a class="btn light" href="/login">Log in</a></div><p class="muted">✓ No card required &nbsp; ✓ Instant account number &nbsp; ✓ Secure hashed passwords</p></div><div class="card bank-card"><div style="display:flex;justify-content:space-between"><b>OnlineBanking</b><span>DEBIT</span></div><div class="num">•••• •••• •••• 2026</div><div style="display:flex;justify-content:space-between"><span>ACCOUNT HOLDER<br><b>YOUR NAME</b></span><span>BALANCE<br><b>৳ 1,000.00</b></span></div></div></div></div>
-<section><div class="wrap stats"><div class="card stat"><b>24/7</b>Online access</div><div class="card stat"><b>৳1,000</b>Welcome bonus</div><div class="card stat"><b>Instant</b>Transfers</div><div class="card stat"><b>100%</b>Free to open</div></div></section>
-<section id="services" style="padding-top:0"><div class="wrap"><h2>Everything you need from a modern bank</h2><p class="muted">Real accounts and transactions, stored securely in MongoDB Atlas.</p><div class="grid">
-<div class="card"><div class="icon">🏦</div><h3>Instant account opening</h3><p class="muted">Register with your name, email and phone number and get your account number immediately.</p></div>
-<div class="card"><div class="icon">💸</div><h3>Transfers, deposits &amp; withdrawals</h3><p class="muted">Move money between accounts with a full transaction history and live balance updates.</p></div>
-<div class="card"><div class="icon">🛡️</div><h3>Admin &amp; security</h3><p class="muted">Salted password hashing, signed sessions and an admin panel to monitor and freeze accounts.</p></div>
+<div class="hero"><div class="hero-grid"><div><div class="eyebrow">Student Project • Educational Demo Only</div><h1>Naser Bank Demo:<br>a student banking project.</h1><p class="lead">This is a classroom-style demo built to learn full-stack web development. Create a pretend demo account with fake details, try a sample balance, and explore how deposits, withdrawals and transfers work in code. No real money, no real bank.</p><div class="actions"><a class="btn green" href="/register">Create demo account →</a><a class="btn light" href="/login">Demo log in</a></div><p class="muted">✓ Educational demo &nbsp; ✓ Use fake details only &nbsp; ✓ Sample credits, not real money</p></div><div class="card bank-card"><div style="display:flex;justify-content:space-between"><b>Naser Bank Demo</b><span>DEMO CARD</span></div><div class="num">•••• •••• •••• DEMO</div><div style="display:flex;justify-content:space-between"><span>DEMO USER<br><b>STUDENT PROJECT</b></span><span>SAMPLE BALANCE<br><b>1,000 demo credits</b></span></div></div></div></div>
+<section><div class="wrap stats"><div class="card stat"><b>Demo</b>Not a real bank</div><div class="card stat"><b>1,000</b>Sample demo credits</div><div class="card stat"><b>Student</b>Educational project</div><div class="card stat"><b>Fake</b>Use test details only</div></div></section>
+<section id="features" style="padding-top:0"><div class="wrap"><h2>What this student project demonstrates</h2><p class="muted">A learning project showing frontend, backend API and database working together. All balances are pretend demo credits stored for demonstration.</p><div class="grid">
+<div class="card"><div class="icon">🎓</div><h3>Demo account creation</h3><p class="muted">Register with fake/test details to see how account creation and login flows are built.</p></div>
+<div class="card"><div class="icon">🧪</div><h3>Sample transactions</h3><p class="muted">Try pretend deposits, withdrawals and transfers between demo accounts, with a transaction history.</p></div>
+<div class="card"><div class="icon">🛠️</div><h3>Demo admin panel</h3><p class="muted">An admin view for the project owner to monitor demo accounts and freeze test accounts.</p></div>
 </div></div></section>
-<section class="team" id="team"><div class="wrap"><h2>Developer Team</h2><p class="muted">The people behind this Online Banking project.</p><div class="grid">
-<div class="card"><div class="avatar">AB</div><h3>abubinnaser81</h3><p class="muted">Original project creator — frontend design and banking concept.</p><a class="btn small" href="https://github.com/abubinnaser81" target="_blank" rel="noopener">GitHub profile</a></div>
-<div class="card"><div class="avatar" style="background:#00a86b">AN</div><h3>abunaser81</h3><p class="muted">Full-stack deployment — backend API, MongoDB database, admin panel and Vercel hosting.</p><a class="btn small" href="https://github.com/abunaser81" target="_blank" rel="noopener">GitHub profile</a></div>
-<div class="card"><div class="avatar" style="background:#7c3aed">OB</div><h3>Online Banking Team</h3><p class="muted">Building secure, simple and accessible digital banking for everyone, everywhere.</p><a class="btn small" href="https://github.com/abunaser81/Online_banking_project" target="_blank" rel="noopener">View source</a></div>
+<section class="team" id="team"><div class="wrap"><h2>Developer Team</h2><p class="muted">The students/developers behind this educational demo project.</p><div class="grid">
+<div class="card"><div class="avatar">AB</div><h3>abubinnaser81</h3><p class="muted">Original project creator — frontend design and project concept.</p><a class="btn small" href="https://github.com/abubinnaser81" target="_blank" rel="noopener">GitHub profile</a></div>
+<div class="card"><div class="avatar" style="background:#00a86b">AN</div><h3>abunaser81</h3><p class="muted">Full-stack demo deployment — backend API, MongoDB database, demo admin panel and Vercel hosting.</p><a class="btn small" href="https://github.com/abunaser81" target="_blank" rel="noopener">GitHub profile</a></div>
+<div class="card"><div class="avatar" style="background:#7c3aed">NB</div><h3>Naser Bank Demo Team</h3><p class="muted">Building this student project to learn secure web development. Not a financial institution.</p><a class="btn small" href="https://github.com/abunaser81/Online_banking_project" target="_blank" rel="noopener">View source</a></div>
 </div></div></section>
 </main>
-<main id="auth" class="view"><section><div class="card form-wrap"><h2 id="authTitle">Log in</h2><p class="muted" id="authSub"></p><div class="msg" id="authMsg"></div><form id="authForm">
-<div class="field" id="nameField"><label>Full name</label><input id="name" autocomplete="name" placeholder="Your full name"></div>
-<div class="field" id="phoneField"><label>Phone number</label><input id="phone" autocomplete="tel" placeholder="01XXXXXXXXX"></div>
-<div class="field"><label>Email address</label><input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
-<div class="field"><label>Password</label><input id="password" type="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"></div>
-<button class="btn green" style="width:100%" id="authBtn">Log in</button></form><p class="muted" id="authSwitch" style="text-align:center"></p></div></section></main>
-<main id="dashboard" class="view"><section><div class="wrap"><h2 id="dashTitle">Dashboard</h2><div class="msg" id="dashMsg"></div><div class="grid">
-<div class="card"><p class="muted">Current balance</p><div class="balance" id="balance">৳0</div><p>Account: <b id="accNo"></b><br><span class="muted" id="accEmail"></span></p><button class="btn small" onclick="logout()">Log out</button></div>
-<div class="card"><h3>Deposit / Withdraw</h3><form id="dwForm"><div class="field"><label>Amount (৳)</label><input id="dwAmount" type="number" min="1" step="0.01" required></div><button class="btn green small" name="kind" value="deposit">Deposit</button> <button class="btn small" name="kind" value="withdraw">Withdraw</button></form></div>
-<div class="card"><h3>Transfer money</h3><form id="transferForm"><div class="field"><label>Recipient account number</label><input id="toAccount" required placeholder="10XXXXXXXX"></div><div class="field"><label>Amount (৳)</label><input id="trAmount" type="number" min="1" step="0.01" required></div><button class="btn green" style="width:100%">Send transfer</button></form></div>
-</div><div class="card" style="margin-top:22px"><h3>Recent transactions</h3><div id="txList"></div></div></div></section></main>
-<main id="admin" class="view"><section><div class="wrap"><h2>Admin Panel</h2><div class="msg" id="adminMsg"></div><div class="stats" id="adminStats"></div><div class="card" style="margin-top:22px;overflow:auto"><h3>All accounts</h3><div id="adminUsers"></div></div><div class="card" style="margin-top:22px;overflow:auto"><h3>Recent transactions</h3><div id="adminTx"></div></div></div></section></main>
-<footer><b>OnlineBanking</b> — Secure digital banking demo project.<br><span>Frontend + Backend API + MongoDB Atlas, deployed on Vercel.</span></footer>
+<main id="auth" class="view"><section><div class="card form-wrap"><h2 id="authTitle">Demo log in</h2><p class="muted" id="authSub"></p><p class="muted"><b>Demo only:</b> use a fake/test email and a password you do not use anywhere else. Never enter real banking credentials.</p><div class="msg" id="authMsg"></div><form id="authForm">
+<div class="field" id="nameField"><label>Demo display name</label><input id="name" autocomplete="off" placeholder="e.g. Test Student"></div>
+<div class="field" id="phoneField"><label>Phone (optional, fake/test only)</label><input id="phone" autocomplete="off" placeholder="e.g. 01000000000"></div>
+<div class="field"><label>Demo email address</label><input id="email" type="email" required autocomplete="off" placeholder="test@example.com"></div>
+<div class="field"><label>Demo password</label><input id="password" type="password" required minlength="8" autocomplete="off" placeholder="At least 8 characters, not a real password"></div>
+<button class="btn green" style="width:100%" id="authBtn">Demo log in</button></form><p class="muted" id="authSwitch" style="text-align:center"></p></div></section></main>
+<main id="dashboard" class="view"><section><div class="wrap"><h2 id="dashTitle">Demo dashboard</h2><p class="muted">Pretend demo credits only — this is not a real bank account and no real money moves.</p><div class="msg" id="dashMsg"></div><div class="grid">
+<div class="card"><p class="muted">Sample demo balance</p><div class="balance" id="balance">0</div><p>Demo account: <b id="accNo"></b><br><span class="muted" id="accEmail"></span></p><button class="btn small" onclick="logout()">Log out</button></div>
+<div class="card"><h3>Demo deposit / withdraw</h3><form id="dwForm"><div class="field"><label>Amount (demo credits)</label><input id="dwAmount" type="number" min="1" step="0.01" required></div><button class="btn green small" name="kind" value="deposit">Demo deposit</button> <button class="btn small" name="kind" value="withdraw">Demo withdraw</button></form></div>
+<div class="card"><h3>Demo transfer</h3><form id="transferForm"><div class="field"><label>Recipient demo account number</label><input id="toAccount" required placeholder="10XXXXXXXX"></div><div class="field"><label>Amount (demo credits)</label><input id="trAmount" type="number" min="1" step="0.01" required></div><button class="btn green" style="width:100%">Send demo transfer</button></form></div>
+</div><div class="card" style="margin-top:22px"><h3>Recent demo transactions</h3><div id="txList"></div></div></div></section></main>
+<main id="admin" class="view"><section><div class="wrap"><h2>Demo Admin Panel</h2><p class="muted">Project-owner view of demo accounts only. Not a real bank.</p><div class="msg" id="adminMsg"></div><div class="stats" id="adminStats"></div><div class="card" style="margin-top:22px;overflow:auto"><h3>All demo accounts</h3><div id="adminUsers"></div></div><div class="card" style="margin-top:22px;overflow:auto"><h3>Recent demo transactions</h3><div id="adminTx"></div></div></div></section></main>
+<footer><b>Naser Bank Demo</b> — a student educational project.<br><span>Disclaimer: This website is a demo for learning purposes only. It is not a real bank, not a financial institution, and does not hold or move real money. Do not enter real banking credentials or sensitive personal information.</span><br><span>Frontend + Backend API + MongoDB Atlas, deployed on Vercel.</span></footer>
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const money=n=>'৳'+Number(n||0).toLocaleString('en-BD',{minimumFractionDigits:2,maximumFractionDigits:2});
+const money=n=>Number(n||0).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})+' demo credits';
 const token=()=>localStorage.getItem('bank_token');
 async function api(action,method='GET',body){
   const r=await fetch('/api?action='+action,{method,headers:{'Content-Type':'application/json',...(token()?{Authorization:'Bearer '+token()}:{})},body:body?JSON.stringify(body):undefined});
@@ -63,34 +65,34 @@ function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remo
 function msg(id,text,ok){const e=$(id);e.textContent=text;e.className='msg '+(ok?'ok':'error');}
 function logout(){localStorage.removeItem('bank_token');localStorage.removeItem('bank_user');location.href='/login';}
 function txTable(list){
-  if(!list.length) return '<p class="muted">No transactions yet.</p>';
+  if(!list.length) return '<p class="muted">No demo transactions yet.</p>';
   return '<table class="table"><tr><th>Date</th><th>Description</th><th>Amount</th><th>Balance after</th></tr>'+list.map(t=>'<tr><td>'+new Date(t.createdAt).toLocaleString()+'</td><td>'+esc(t.note||t.type)+'</td><td class="'+(t.amount>=0?'pos':'neg')+'">'+(t.amount>=0?'+':'−')+money(Math.abs(t.amount))+'</td><td>'+money(t.balanceAfter)+'</td></tr>').join('')+'</table>';
 }
 async function loadDashboard(){
   if(!token()){location.href='/login';return;}
   show('dashboard');
-  try{const d=await api('me');const u=d.user;$('dashTitle').textContent='Welcome, '+u.name;$('balance').textContent=money(u.balance);$('accNo').textContent=u.accountNumber;$('accEmail').textContent=u.email;$('txList').innerHTML=txTable(d.transactions);}
+  try{const d=await api('me');const u=d.user;$('dashTitle').textContent='Demo dashboard — welcome, '+u.name;$('balance').textContent=money(u.balance);$('accNo').textContent=u.accountNumber;$('accEmail').textContent=u.email;$('txList').innerHTML=txTable(d.transactions);}
   catch(e){msg('dashMsg',e.message);}
 }
 async function loadAdmin(){
   if(!token()){location.href='/login';return;}
   show('admin');
   try{const d=await api('admin');const s=d.stats;
-    $('adminStats').innerHTML=[['Customers',s.customers],['Total balance',money(s.totalBalance)],['Transactions',s.transactions],['Frozen accounts',s.frozen]].map(x=>'<div class="card stat"><b>'+x[1]+'</b>'+x[0]+'</div>').join('');
-    $('adminUsers').innerHTML='<table class="table"><tr><th>Name</th><th>Email</th><th>Account</th><th>Role</th><th>Status</th><th>Balance</th><th>Action</th></tr>'+d.users.map(u=>'<tr><td>'+esc(u.name)+'</td><td>'+esc(u.email)+'</td><td>'+esc(u.accountNumber)+'</td><td>'+esc(u.role)+'</td><td>'+esc(u.status)+'</td><td>'+money(u.balance)+'</td><td>'+(u.role==='admin'?'—':'<button class="btn small" onclick="toggleUser(\''+u.id+'\')">'+(u.status==='frozen'?'Unfreeze':'Freeze')+'</button>')+'</td></tr>').join('')+'</table>';
+    $('adminStats').innerHTML=[['Demo customers',s.customers],['Total demo balance',money(s.totalBalance)],['Demo transactions',s.transactions],['Frozen demo accounts',s.frozen]].map(x=>'<div class="card stat"><b>'+x[1]+'</b>'+x[0]+'</div>').join('');
+    $('adminUsers').innerHTML='<table class="table"><tr><th>Name</th><th>Email</th><th>Demo account</th><th>Role</th><th>Status</th><th>Balance</th><th>Action</th></tr>'+d.users.map(u=>'<tr><td>'+esc(u.name)+'</td><td>'+esc(u.email)+'</td><td>'+esc(u.accountNumber)+'</td><td>'+esc(u.role)+'</td><td>'+esc(u.status)+'</td><td>'+money(u.balance)+'</td><td>'+(u.role==='admin'?'—':'<button class="btn small" onclick="toggleUser(\''+u.id+'\')">'+(u.status==='frozen'?'Unfreeze':'Freeze')+'</button>')+'</td></tr>').join('')+'</table>';
     $('adminTx').innerHTML=txTable(d.transactions);
-  }catch(e){msg('adminMsg',e.message+' If you are the administrator, please log in with the admin account first.');}
+  }catch(e){msg('adminMsg',e.message+' If you are the project administrator, please log in with the demo admin account first.');}
 }
 async function toggleUser(id){try{const d=await api('admin-toggle','POST',{id});msg('adminMsg',d.message,true);loadAdmin();}catch(e){msg('adminMsg',e.message);}}
 const path=location.pathname.replace(/\/$/,'')||'/';
-if(token()) $('navAuth').innerHTML='<a href="/dashboard">Dashboard</a> <button class="btn small" onclick="logout()">Log out</button>';
+if(token()) $('navAuth').innerHTML='<a href="/dashboard">Demo dashboard</a> <button class="btn small" onclick="logout()">Log out</button>';
 if(path==='/login'||path==='/register'){
   const isReg=path==='/register'; show('auth');
-  $('authTitle').textContent=isReg?'Open your free account':'Welcome back';
-  $('authSub').textContent=isReg?'Get your account number instantly plus a ৳1,000 welcome bonus.':'Log in to check your balance and manage your money.';
-  $('authBtn').textContent=isReg?'Create account':'Log in';
+  $('authTitle').textContent=isReg?'Create a demo account':'Demo log in';
+  $('authSub').textContent=isReg?'Student demo only: use fake/test details. You will get a pretend demo account with 1,000 sample credits.':'Log in to your pretend demo account. Not a real bank.';
+  $('authBtn').textContent=isReg?'Create demo account':'Demo log in';
   $('nameField').style.display=isReg?'block':'none'; $('phoneField').style.display=isReg?'block':'none';
-  $('authSwitch').innerHTML=isReg?'Already have an account? <a href="/login"><b>Log in</b></a>':'New to OnlineBanking? <a href="/register"><b>Open an account</b></a>';
+  $('authSwitch').innerHTML=isReg?'Already have a demo account? <a href="/login"><b>Demo log in</b></a>':'New to this demo? <a href="/register"><b>Create a demo account</b></a>';
   $('authForm').onsubmit=async e=>{e.preventDefault();$('authBtn').disabled=true;
     try{const d=await api(isReg?'register':'login','POST',{name:$('name').value,email:$('email').value,phone:$('phone').value,password:$('password').value});
       localStorage.setItem('bank_token',d.token);localStorage.setItem('bank_user',JSON.stringify(d.user));
