@@ -1,857 +1,108 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <!-- Basic -->
-  <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <!-- Mobile Metas -->
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <!-- Site Metas -->
-  <meta name="keywords" content="" />
-  <meta name="description" content="" />
-  <meta name="author" content="" />
-  <link rel="shortcut icon" href="images/icon.png" type="">
-
-  <title> Online Banking </title>
-
-  <!-- bootstrap core css -->
-  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
-
-  <!-- fonts style -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-
-  <!--owl slider stylesheet -->
-  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
-
-  <!-- font awesome style -->
-  <link href="css/font-awesome.min.css" rel="stylesheet" />
-
-  <!-- Custom styles for this template -->
-  <link href="css/style.css" rel="stylesheet" />
-  <!-- responsive style -->
-  <link href="css/responsive.css" rel="stylesheet" />
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online Banking — Secure Digital Banking</title>
+<meta name="description" content="Open an account, check your balance, deposit, withdraw and transfer money securely online.">
+<link rel="icon" href="images/icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#0f2040;background:#f6f8fc}a{text-decoration:none;color:inherit}
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);box-shadow:0 4px 24px rgba(15,32,64,.08)}
+.logo{font-size:24px;font-weight:900;color:#063b8f}.logo span{color:#00a86b}.links{display:flex;gap:22px;align-items:center;font-weight:650}.btn{display:inline-block;border:0;cursor:pointer;padding:12px 20px;border-radius:999px;background:#063b8f;color:#fff;font-weight:800;box-shadow:0 8px 20px rgba(6,59,143,.25)}.btn.green{background:#00a86b}.btn.light{background:#fff;color:#063b8f}.btn:disabled{opacity:.6}
+.hero{padding:72px 6vw 84px;background:radial-gradient(circle at 85% 15%,rgba(0,216,151,.45),transparent 32%),linear-gradient(135deg,#041b4d,#063b8f 55%,#0077b6);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;max-width:1240px;margin:auto}.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:#7ef0c1;font-weight:900;font-size:13px}h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:16px 0}h2{font-size:36px;margin:0 0 14px}.lead{font-size:19px;line-height:1.65;color:#dbeafe;max-width:650px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.card{background:#fff;border-radius:24px;padding:28px;box-shadow:0 20px 50px rgba(15,32,64,.12)}.bank-card{background:linear-gradient(135deg,#00a86b,#063b8f);color:#fff;transform:rotate(-2deg)}.bank-card .num{font-size:26px;letter-spacing:.12em;margin:38px 0}.muted{color:#64748b}.hero .muted{color:#bfdbfe}
+section{padding:72px 6vw}.wrap{max-width:1240px;margin:auto}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.icon{font-size:34px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}.stat b{font-size:34px;color:#063b8f;display:block}
+.team{background:#eef6ff}.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#063b8f;color:#fff;font-size:26px;font-weight:900;margin-bottom:14px}
+.view{display:none}.view.active{display:block}.form-wrap{max-width:520px;margin:auto}.field{margin:16px 0}.field label{font-weight:750;display:block;margin-bottom:7px}.field input{width:100%;padding:14px 16px;border:1.5px solid #cbd5e1;border-radius:14px;font-size:16px}.msg{padding:14px;border-radius:14px;margin:16px 0;display:none}.msg.error{display:block;background:#fee2e2;color:#991b1b}.msg.ok{display:block;background:#dcfce7;color:#166534}
+.balance{font-size:46px;font-weight:950;color:#063b8f}.table{width:100%;border-collapse:collapse}.table th,.table td{padding:12px;border-bottom:1px solid #e2e8f0;text-align:left}.pos{color:#00875a;font-weight:800}.neg{color:#dc2626;font-weight:800}.small{padding:8px 13px;font-size:14px}
+footer{background:#041b4d;color:#dbeafe;padding:42px 6vw;text-align:center}
+@media(max-width:850px){.hero-grid,.grid,.stats{grid-template-columns:1fr}.links a:not(.btn){display:none}.table{font-size:13px}}
+</style>
 </head>
-
 <body>
-
-  <div class="hero_area">
-
-    <div class="hero_bg_box">
-      <div class="bg_img_box">
-        <img src="images/hero-bg.png" alt="">
-      </div>
-    </div>
-
-    <!-- header section strats -->
-    <header class="header_section">
-      <div class="container-fluid">
-        <nav class="navbar navbar-expand-lg custom_nav-container ">
-          <a class="navbar-brand" href="index.html">
-            <span>
-              Online Banking
-            </span>
-          </a>
-
-          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class=""> </span>
-          </button>
-
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav  ">
-              <li class="nav-item active">
-                <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="about.html"> About</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="service.html">Services</a>
-              </li>
-              <!-- <li class="nav-item">
-                <a class="nav-link" href="why.html">Why Us</a>
-              </li> -->
-              <!-- <li class="nav-item">
-                <a class="nav-link" href="my.html">my</a>
-              </li> -->
-              <li class="nav-item">
-                <a class="nav-link" href="login.html"> <i class="fa fa-user" aria-hidden="true"></i> Login</a>
-              </li>
-              <form class="form-inline">
-                <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit">
-                  <i class="fa fa-search" aria-hidden="true"></i>
-                </button>
-              </form>
-            </ul>
-          </div>
-        </nav>
-      </div>
-    </header>
-    <!-- end header section -->
-    <!-- slider section -->
-    <section class="slider_section ">
-      <div id="customCarousel1" class="carousel slide" data-ride="carousel">
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <div class="container ">
-              <div class="row">
-                <div class="col-md-6 ">
-                  <div class="detail-box">
-                    <h1>
-                      Online Banking  <br>
-                      System
-                    </h1>
-                    <p>
-                      An Online Banking System is a digital platform that allows users to perform financial transactions, such as money transfers, bill payments, deposits, withdrawals, and account management, through the internet without visiting a physical bank.
-                    </p>
-                    <div class="btn-box">
-                      <a href="" class="btn1">
-                        Read More
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6">
-                  <div class="img-box">
-                    <img src="./images/bgn1.png" alt="">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="carousel-item ">
-            <div class="container ">
-              <div class="row">
-                <div class="col-md-6 ">
-                  <div class="detail-box">
-                    <h1>
-                      Online Banking<br>
-                      System
-                    </h1>
-                    <p>
-                      Explicabo esse amet tempora quibusdam laudantium, laborum eaque magnam fugiat hic? Esse dicta aliquid error repudiandae earum suscipit fugiat molestias, veniam, vel architecto veritatis delectus repellat modi impedit sequi.
-                    </p>
-                    <div class="btn-box">
-                      <a href="" class="btn1">
-                        Read More
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6">
-                  <div class="img-box">
-                    <img src="images/slider-img.png" alt="">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="carousel-item">
-            <div class="container ">
-              <div class="row">
-                <div class="col-md-6 ">
-                  <div class="detail-box">
-                    <h1>
-                      Online Banking<br>
-                      System
-                    </h1>
-                    <p>
-                      Explicabo esse amet tempora quibusdam laudantium, laborum eaque magnam fugiat hic? Esse dicta aliquid error repudiandae earum suscipit fugiat molestias, veniam, vel architecto veritatis delectus repellat modi impedit sequi.
-                    </p>
-                    <div class="btn-box">
-                      <a href="" class="btn1">
-                        Read More
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6">
-                  <div class="img-box">
-                    <img src="images/bbbhh.png" alt="">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <ol class="carousel-indicators">
-          <li data-target="#customCarousel1" data-slide-to="0" class="active"></li>
-          <li data-target="#customCarousel1" data-slide-to="1"></li>
-          <li data-target="#customCarousel1" data-slide-to="2"></li>
-        </ol>
-      </div>
-
-    </section>
-    <!-- end slider section -->
-  </div>
-
-
-  <!-- service section -->
-
-  <section class="service_section layout_padding">
-    <div class="service_container">
-      <div class="container ">
-        <div class="heading_container heading_center">
-          <h2>
-            Our <span>Services</span>
-          </h2>
-          <p>
-            There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration
-          </p>
-        </div>
-        <div class="row">
-          <div class="col-md-4 ">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/bill pay.png" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Bill Pay
-                </h5>
-                <!-- <p>
-                  fact that a reader will be distracted by the readable content of a page when looking at its layout.
-                  The
-                  point of using
-                </p> -->
-                <a href="">
-                  Read More
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 ">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/saving box.png" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Savings
-                </h5>
-                <!-- <p>
-                  fact that a reader will be distracted by the readable content of a page when looking at its layout.
-                  The
-                  point of using
-                </p> -->
-                <a href="">
-                  Read More
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 ">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/transaction.png" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Transaction
-                </h5>
-                <!-- <p>
-                  fact that a reader will be distracted by the readable content of a page when looking at its layout.
-                  The
-                  point of using
-                </p> -->
-                <a href="">
-                  Read More
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 ">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/deposit box.png" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Deposit
-                </h5>
-                <!-- <p>
-                  fact that a reader will be distracted by the readable content of a page when looking at its layout.
-                  The
-                  point of using
-                </p> -->
-                <a href="">
-                  Read More
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 ">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/withdraw box.png" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Withdraw
-                </h5>
-                <!-- <p>
-                  fact that a reader will be distracted by the readable content of a page when looking at its layout.
-                  The
-                  point of using
-                </p> -->
-                <a href="">
-                  Read More
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 ">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/loan box.jpg" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Loan
-                </h5>
-                <!-- <p>
-                  fact that a reader will be distracted by the readable content of a page when looking at its layout.
-                  The
-                  point of using
-                </p> -->
-                <a href="">
-                  Read More
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 ">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/found box.png" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                   Fund transfes
-                </h5>
-                <!-- <p>
-                  fact that a reader will be distracted by the readable content of a page when looking at its layout.
-                  The
-                  point of using
-                </p> -->
-                <a href="">
-                  Read More
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="btn-box">
-          <a href="">
-            View All
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- end service section -->
-
-
-  <!-- about section -->
-
-  <section class="about_section layout_padding">
-    <div class="container  ">
-      <div class="heading_container heading_center">
-        <h2>
-          About <span>Us</span>
-        </h2>
-        <p>
-          Welcome to our Online Banking System, a secure and convenient way to manage your finances anytime, anywhere. We provide seamless digital banking services, including fund transfers, bill payments, savings, loans, and more. Our goal is to make banking fast, easy, and accessible, ensuring a hassle-free experience for our customers.
-        </p>
-      </div>
-      <div class="row">
-        <div class="col-md-6 ">
-          <div class="img-box">
-            <img src="images/about-img.png" alt="">
-          </div>
-        </div>
-        <div class="col-md-6">
-          <div class="detail-box">
-            <h3>
-              We Are Banking Online 
-            </h3>
-            <p>
-              We provide a secure, fast, and convenient way to manage your finances online. With services like fund transfers, bill payments, savings, loans, and more, we ensure hassle-free banking at your fingertips.
-
-                Safe. Reliable. Anytime, Anywhere.
-            </p>
-            <p>
-              At Online Banking System, we are committed to providing a secure, fast, and user-friendly banking experience. Our platform allows users to manage their finances from anywhere, anytime, with just a few clicks.
-            </p>
-            <a href="">
-              Read More
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- end about section -->
-
-  <!-- why section -->
-
-  <!-- <section class="why_section layout_padding">
-    <div class="container">
-      <div class="heading_container heading_center">
-        <h2>
-          Why Choose <span>Us</span>
-        </h2>
-      </div>
-      <div class="why_container">
-        <div class="box">
-          <div class="img-box">
-            <img src="images/w1.png" alt="">
-          </div>
-          <div class="detail-box">
-            <h5>
-              Expert Management
-            </h5>
-            <p>
-              Incidunt odit rerum tenetur alias architecto asperiores omnis cumque doloribus aperiam numquam! Eligendi corrupti, molestias laborum dolores quod nisi vitae voluptate ipsa? In tempore voluptate ducimus officia id, aspernatur nihil.
-              Tempore laborum nesciunt ut veniam, nemo officia ullam repudiandae repellat veritatis unde reiciendis possimus animi autem natus
-            </p>
-          </div>
-        </div>
-        <div class="box">
-          <div class="img-box">
-            <img src="images/w2.png" alt="">
-          </div>
-          <div class="detail-box">
-            <h5>
-              Secure Investment
-            </h5>
-            <p>
-              Incidunt odit rerum tenetur alias architecto asperiores omnis cumque doloribus aperiam numquam! Eligendi corrupti, molestias laborum dolores quod nisi vitae voluptate ipsa? In tempore voluptate ducimus officia id, aspernatur nihil.
-              Tempore laborum nesciunt ut veniam, nemo officia ullam repudiandae repellat veritatis unde reiciendis possimus animi autem natus
-            </p>
-          </div>
-        </div>
-        <div class="box">
-          <div class="img-box">
-            <img src="images/w3.png" alt="">
-          </div>
-          <div class="detail-box">
-            <h5>
-              Instant Trading
-            </h5>
-            <p>
-              Incidunt odit rerum tenetur alias architecto asperiores omnis cumque doloribus aperiam numquam! Eligendi corrupti, molestias laborum dolores quod nisi vitae voluptate ipsa? In tempore voluptate ducimus officia id, aspernatur nihil.
-              Tempore laborum nesciunt ut veniam, nemo officia ullam repudiandae repellat veritatis unde reiciendis possimus animi autem natus
-            </p>
-          </div>
-        </div>
-        <div class="box">
-          <div class="img-box">
-            <img src="images/w4.png" alt="">
-          </div>
-          <div class="detail-box">
-            <h5>
-              Happy Customers
-            </h5>
-            <p>
-              Incidunt odit rerum tenetur alias architecto asperiores omnis cumque doloribus aperiam numquam! Eligendi corrupti, molestias laborum dolores quod nisi vitae voluptate ipsa? In tempore voluptate ducimus officia id, aspernatur nihil.
-              Tempore laborum nesciunt ut veniam, nemo officia ullam repudiandae repellat veritatis unde reiciendis possimus animi autem natus
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="btn-box">
-        <a href="">
-          Read More
-        </a>
-      </div>
-    </div>
-  </section> -->
-
-  <!-- end why section -->
-
-  <!-- team section -->
-  <!-- <section class="team_section layout_padding">
-    <div class="container-fluid">
-      <div class="heading_container heading_center">
-        <h2 class="">
-          Our <span> Team</span>
-        </h2>
-      </div>
-
-      <div class="team_container">
-        <div class="row">
-          <div class="col-lg-3 col-sm-6">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/team-1.jpg" class="img1" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Joseph Brown
-                </h5>
-                <p>
-                  Marketing Head
-                </p>
-              </div>
-              <div class="social_box">
-                <a href="#">
-                  <i class="fa fa-facebook" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-twitter" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-linkedin" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-instagram" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-youtube-play" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-sm-6">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/team-2.jpg" class="img1" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Nancy White
-                </h5>
-                <p>
-                  Marketing Head
-                </p>
-              </div>
-              <div class="social_box">
-                <a href="#">
-                  <i class="fa fa-facebook" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-twitter" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-linkedin" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-instagram" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-youtube-play" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-sm-6">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/team-3.jpg" class="img1" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Earl Martinez
-                </h5>
-                <p>
-                  Marketing Head
-                </p>
-              </div>
-              <div class="social_box">
-                <a href="#">
-                  <i class="fa fa-facebook" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-twitter" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-linkedin" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-instagram" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-youtube-play" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-sm-6">
-            <div class="box ">
-              <div class="img-box">
-                <img src="images/team-4.jpg" class="img1" alt="">
-              </div>
-              <div class="detail-box">
-                <h5>
-                  Josephine Allard
-                </h5>
-                <p>
-                  Marketing Head
-                </p>
-              </div>
-              <div class="social_box">
-                <a href="#">
-                  <i class="fa fa-facebook" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-twitter" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-linkedin" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-instagram" aria-hidden="true"></i>
-                </a>
-                <a href="#">
-                  <i class="fa fa-youtube-play" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section> -->
-  <!-- end team section -->
-
-
-  <!-- client section -->
-
-  <section class="client_section layout_padding">
-    <div class="container">
-      <div class="heading_container heading_center psudo_white_primary mb_45">
-        <h2>
-          What says our <span>Customers</span>
-        </h2>
-      </div>
-      <div class="carousel-wrap ">
-        <div class="owl-carousel client_owl-carousel">
-          <div class="item">
-            <div class="box">
-              <div class="img-box">
-                <img src="images/client1.jpg" alt="" class="box-img">
-              </div>
-              <div class="detail-box">
-                <div class="client_id">
-                  <div class="client_info">
-                    <h6>
-                      Emma R.
-                    </h6>
-                    <p>
-                      Seamless and Secure
-                    </p>
-                  </div>
-                  <i class="fa fa-quote-left" aria-hidden="true"></i>
-                </div>
-                <p>
-                  "The Online Banking System has made managing my finances effortless. I can transfer funds and pay bills in seconds!" </p>
-              </div>
-            </div>
-          </div>
-          <div class="item">
-            <div class="box">
-              <div class="img-box">
-                <img src="images/client2.jpg" alt="" class="box-img">
-              </div>
-              <div class="detail-box">
-                <div class="client_id">
-                  <div class="client_info">
-                    <h6>
-                      John D
-                    </h6>
-                    <p>
-                      Best Digital Banking Experience
-                    </p>
-                  </div>
-                  <i class="fa fa-quote-left" aria-hidden="true"></i>
-                </div>
-                <p>
-                  "I love how user-friendly the platform is. The security features give me peace of mind while banking online.</p>
-              </div>
-            </div>
-          </div>
-          <div class="item">
-            <div class="box">
-              <div class="img-box">
-                <img src="images/client1.jpg" alt="" class="box-img">
-              </div>
-              <div class="detail-box">
-                <div class="client_id">
-                  <div class="client_info">
-                    <h6>
-                      LusDen
-                    </h6>
-                    <p>
-                      magna aliqua. Ut
-                    </p>
-                  </div>
-                  <i class="fa fa-quote-left" aria-hidden="true"></i>
-                </div>
-                <p>
-                 
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis </p>
-              </div>
-            </div>
-          </div>
-          <div class="item">
-            <div class="box">
-              <div class="img-box">
-                <img src="images/client2.jpg" alt="" class="box-img">
-              </div>
-              <div class="detail-box">
-                <div class="client_id">
-                  <div class="client_info">
-                    <h6>
-                      Zen Court
-                    </h6>
-                    <p>
-                      magna aliqua. Ut
-                    </p>
-                  </div>
-                  <i class="fa fa-quote-left" aria-hidden="true"></i>
-                </div>
-                <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- end client section -->
-
-
-  <!-- info section -->
-
-  <section class="info_section layout_padding2">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-6 col-lg-3 info_col">
-          <div class="info_contact">
-            <h4>
-              Address
-            </h4>
-            <div class="contact_link_box">
-              <!-- <a href="">
-                <i class="fa fa-map-marker" aria-hidden="true"></i>
-                <span>
-                  Location
-                </span>
-              </a> -->
-              <a href="">
-                <i class="fa fa-phone" aria-hidden="true"></i>
-                <span>
-                  01832617081
-                </span>
-              </a>
-              <a href="">
-                <i class="fa fa-envelope" aria-hidden="true"></i>
-                <span>
-                  abunaser50032@gmail.com
-                </span>
-              </a>
-            </div>
-          </div>
-          <div class="info_social">
-            <a href="">
-              <i class="fa fa-facebook" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i class="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i class="fa fa-linkedin" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i class="fa fa-instagram" aria-hidden="true"></i>
-            </a>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-3 info_col">
-          <div class="info_detail">
-            <h4>
-              Info
-            </h4>
-            <p>
-             An Online Banking System is a digital platform that allows individuals and businesses to perform financial transactions via the internet. It eliminates the need to visit a physical bank and provides a fast, secure, and convenient way to manage finances from anywhere.
-            </p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-2 mx-auto info_col">
-          <div class="info_link_box">
-            <h4>
-              Links
-            </h4>
-            <div class="info_links">
-              <a class="active" href="index.html">
-                Home
-              </a>
-              <a class="" href="about.html">
-                About
-              </a>
-              <a class="" href="service.html">
-                Services
-              </a>
-              <!-- <a class="" href="why.html">
-                Why Us
-              </a> -->
-              <!-- <a class="" href="my.html">
-                my
-              </a> -->
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-3 info_col ">
-          <h4>
-            Subscribe
-          </h4>
-          <form action="#">
-            <input type="text" placeholder="Enter email" />
-            <button type="submit">
-              Subscribe
-            </button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- end info section -->
-
-  <!-- footer section -->
-  <section class="footer_section">
-    <!-- <div class="container">
-      <p>
-        &copy; <span id="displayYear"></span> All Rights Reserved By
-        <a href="https://html.design/">AB Naser</a>
-      </p>
-    </div> -->
-  </section>
-  <!-- footer section -->
-
-  <!-- jQery -->
-  <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
-  <!-- popper js -->
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous">
-  </script>
-  <!-- bootstrap js -->
-  <script type="text/javascript" src="js/bootstrap.js"></script>
-  <!-- owl slider -->
-  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
-  </script>
-  <!-- custom js -->
-  <script type="text/javascript" src="js/custom.js"></script>
-  <!-- Google Map -->
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap">
-  </script>
-  <!-- End Google Map -->
-
+<header class="nav"><a class="logo" href="/">Online<span>Banking</span></a><nav class="links"><a href="/#services">Services</a><a href="/#team">Developer Team</a><a href="/admin">Admin</a><span id="navAuth"><a href="/login">Log in</a> <a class="btn green" href="/register">Open account</a></span></nav></header>
+<main id="home" class="view">
+<div class="hero"><div class="hero-grid"><div><div class="eyebrow">Secure • Fast • 24/7 Digital Banking</div><h1>Your money,<br>beautifully under control.</h1><p class="lead">Open a free account in minutes, receive a ৳1,000 welcome bonus, check your balance, deposit, withdraw and transfer money — all from one polished dashboard.</p><div class="actions"><a class="btn green" href="/register">Create free account →</a><a class="btn light" href="/login">Log in</a></div><p class="muted">✓ No card required &nbsp; ✓ Instant account number &nbsp; ✓ Secure hashed passwords</p></div><div class="card bank-card"><div style="display:flex;justify-content:space-between"><b>OnlineBanking</b><span>DEBIT</span></div><div class="num">•••• •••• •••• 2026</div><div style="display:flex;justify-content:space-between"><span>ACCOUNT HOLDER<br><b>YOUR NAME</b></span><span>BALANCE<br><b>৳ 1,000.00</b></span></div></div></div></div>
+<section><div class="wrap stats"><div class="card stat"><b>24/7</b>Online access</div><div class="card stat"><b>৳1,000</b>Welcome bonus</div><div class="card stat"><b>Instant</b>Transfers</div><div class="card stat"><b>100%</b>Free to open</div></div></section>
+<section id="services" style="padding-top:0"><div class="wrap"><h2>Everything you need from a modern bank</h2><p class="muted">Real accounts and transactions, stored securely in MongoDB Atlas.</p><div class="grid">
+<div class="card"><div class="icon">🏦</div><h3>Instant account opening</h3><p class="muted">Register with your name, email and phone number and get your account number immediately.</p></div>
+<div class="card"><div class="icon">💸</div><h3>Transfers, deposits &amp; withdrawals</h3><p class="muted">Move money between accounts with a full transaction history and live balance updates.</p></div>
+<div class="card"><div class="icon">🛡️</div><h3>Admin &amp; security</h3><p class="muted">Salted password hashing, signed sessions and an admin panel to monitor and freeze accounts.</p></div>
+</div></div></section>
+<section class="team" id="team"><div class="wrap"><h2>Developer Team</h2><p class="muted">The people behind this Online Banking project.</p><div class="grid">
+<div class="card"><div class="avatar">AB</div><h3>abubinnaser81</h3><p class="muted">Original project creator — frontend design and banking concept.</p><a class="btn small" href="https://github.com/abubinnaser81" target="_blank" rel="noopener">GitHub profile</a></div>
+<div class="card"><div class="avatar" style="background:#00a86b">AN</div><h3>abunaser81</h3><p class="muted">Full-stack deployment — backend API, MongoDB database, admin panel and Vercel hosting.</p><a class="btn small" href="https://github.com/abunaser81" target="_blank" rel="noopener">GitHub profile</a></div>
+<div class="card"><div class="avatar" style="background:#7c3aed">OB</div><h3>Online Banking Team</h3><p class="muted">Building secure, simple and accessible digital banking for everyone, everywhere.</p><a class="btn small" href="https://github.com/abunaser81/Online_banking_project" target="_blank" rel="noopener">View source</a></div>
+</div></div></section>
+</main>
+<main id="auth" class="view"><section><div class="card form-wrap"><h2 id="authTitle">Log in</h2><p class="muted" id="authSub"></p><div class="msg" id="authMsg"></div><form id="authForm">
+<div class="field" id="nameField"><label>Full name</label><input id="name" autocomplete="name" placeholder="Your full name"></div>
+<div class="field" id="phoneField"><label>Phone number</label><input id="phone" autocomplete="tel" placeholder="01XXXXXXXXX"></div>
+<div class="field"><label>Email address</label><input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+<div class="field"><label>Password</label><input id="password" type="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"></div>
+<button class="btn green" style="width:100%" id="authBtn">Log in</button></form><p class="muted" id="authSwitch" style="text-align:center"></p></div></section></main>
+<main id="dashboard" class="view"><section><div class="wrap"><h2 id="dashTitle">Dashboard</h2><div class="msg" id="dashMsg"></div><div class="grid">
+<div class="card"><p class="muted">Current balance</p><div class="balance" id="balance">৳0</div><p>Account: <b id="accNo"></b><br><span class="muted" id="accEmail"></span></p><button class="btn small" onclick="logout()">Log out</button></div>
+<div class="card"><h3>Deposit / Withdraw</h3><form id="dwForm"><div class="field"><label>Amount (৳)</label><input id="dwAmount" type="number" min="1" step="0.01" required></div><button class="btn green small" name="kind" value="deposit">Deposit</button> <button class="btn small" name="kind" value="withdraw">Withdraw</button></form></div>
+<div class="card"><h3>Transfer money</h3><form id="transferForm"><div class="field"><label>Recipient account number</label><input id="toAccount" required placeholder="10XXXXXXXX"></div><div class="field"><label>Amount (৳)</label><input id="trAmount" type="number" min="1" step="0.01" required></div><button class="btn green" style="width:100%">Send transfer</button></form></div>
+</div><div class="card" style="margin-top:22px"><h3>Recent transactions</h3><div id="txList"></div></div></div></section></main>
+<main id="admin" class="view"><section><div class="wrap"><h2>Admin Panel</h2><div class="msg" id="adminMsg"></div><div class="stats" id="adminStats"></div><div class="card" style="margin-top:22px;overflow:auto"><h3>All accounts</h3><div id="adminUsers"></div></div><div class="card" style="margin-top:22px;overflow:auto"><h3>Recent transactions</h3><div id="adminTx"></div></div></div></section></main>
+<footer><b>OnlineBanking</b> — Secure digital banking demo project.<br><span>Frontend + Backend API + MongoDB Atlas, deployed on Vercel.</span></footer>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'৳'+Number(n||0).toLocaleString('en-BD',{minimumFractionDigits:2,maximumFractionDigits:2});
+const token=()=>localStorage.getItem('bank_token');
+async function api(action,method='GET',body){
+  const r=await fetch('/api?action='+action,{method,headers:{'Content-Type':'application/json',...(token()?{Authorization:'Bearer '+token()}:{})},body:body?JSON.stringify(body):undefined});
+  const d=await r.json().catch(()=>({})); if(!r.ok) throw new Error(d.error||'Something went wrong.'); return d;
+}
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));$(id).classList.add('active');}
+function msg(id,text,ok){const e=$(id);e.textContent=text;e.className='msg '+(ok?'ok':'error');}
+function logout(){localStorage.removeItem('bank_token');localStorage.removeItem('bank_user');location.href='/login';}
+function txTable(list){
+  if(!list.length) return '<p class="muted">No transactions yet.</p>';
+  return '<table class="table"><tr><th>Date</th><th>Description</th><th>Amount</th><th>Balance after</th></tr>'+list.map(t=>'<tr><td>'+new Date(t.createdAt).toLocaleString()+'</td><td>'+esc(t.note||t.type)+'</td><td class="'+(t.amount>=0?'pos':'neg')+'">'+(t.amount>=0?'+':'−')+money(Math.abs(t.amount))+'</td><td>'+money(t.balanceAfter)+'</td></tr>').join('')+'</table>';
+}
+async function loadDashboard(){
+  if(!token()){location.href='/login';return;}
+  show('dashboard');
+  try{const d=await api('me');const u=d.user;$('dashTitle').textContent='Welcome, '+u.name;$('balance').textContent=money(u.balance);$('accNo').textContent=u.accountNumber;$('accEmail').textContent=u.email;$('txList').innerHTML=txTable(d.transactions);}
+  catch(e){msg('dashMsg',e.message);}
+}
+async function loadAdmin(){
+  if(!token()){location.href='/login';return;}
+  show('admin');
+  try{const d=await api('admin');const s=d.stats;
+    $('adminStats').innerHTML=[['Customers',s.customers],['Total balance',money(s.totalBalance)],['Transactions',s.transactions],['Frozen accounts',s.frozen]].map(x=>'<div class="card stat"><b>'+x[1]+'</b>'+x[0]+'</div>').join('');
+    $('adminUsers').innerHTML='<table class="table"><tr><th>Name</th><th>Email</th><th>Account</th><th>Role</th><th>Status</th><th>Balance</th><th>Action</th></tr>'+d.users.map(u=>'<tr><td>'+esc(u.name)+'</td><td>'+esc(u.email)+'</td><td>'+esc(u.accountNumber)+'</td><td>'+esc(u.role)+'</td><td>'+esc(u.status)+'</td><td>'+money(u.balance)+'</td><td>'+(u.role==='admin'?'—':'<button class="btn small" onclick="toggleUser(\''+u.id+'\')">'+(u.status==='frozen'?'Unfreeze':'Freeze')+'</button>')+'</td></tr>').join('')+'</table>';
+    $('adminTx').innerHTML=txTable(d.transactions);
+  }catch(e){msg('adminMsg',e.message+' If you are the administrator, please log in with the admin account first.');}
+}
+async function toggleUser(id){try{const d=await api('admin-toggle','POST',{id});msg('adminMsg',d.message,true);loadAdmin();}catch(e){msg('adminMsg',e.message);}}
+const path=location.pathname.replace(/\/$/,'')||'/';
+if(token()) $('navAuth').innerHTML='<a href="/dashboard">Dashboard</a> <button class="btn small" onclick="logout()">Log out</button>';
+if(path==='/login'||path==='/register'){
+  const isReg=path==='/register'; show('auth');
+  $('authTitle').textContent=isReg?'Open your free account':'Welcome back';
+  $('authSub').textContent=isReg?'Get your account number instantly plus a ৳1,000 welcome bonus.':'Log in to check your balance and manage your money.';
+  $('authBtn').textContent=isReg?'Create account':'Log in';
+  $('nameField').style.display=isReg?'block':'none'; $('phoneField').style.display=isReg?'block':'none';
+  $('authSwitch').innerHTML=isReg?'Already have an account? <a href="/login"><b>Log in</b></a>':'New to OnlineBanking? <a href="/register"><b>Open an account</b></a>';
+  $('authForm').onsubmit=async e=>{e.preventDefault();$('authBtn').disabled=true;
+    try{const d=await api(isReg?'register':'login','POST',{name:$('name').value,email:$('email').value,phone:$('phone').value,password:$('password').value});
+      localStorage.setItem('bank_token',d.token);localStorage.setItem('bank_user',JSON.stringify(d.user));
+      location.href=d.user.role==='admin'?'/admin':'/dashboard';
+    }catch(err){msg('authMsg',err.message);$('authBtn').disabled=false;}};
+}else if(path==='/dashboard') loadDashboard();
+else if(path==='/admin') loadAdmin();
+else show('home');
+$('dwForm').onsubmit=async e=>{e.preventDefault();const kind=e.submitter.value;
+  try{const d=await api(kind,'POST',{amount:Number($('dwAmount').value)});msg('dashMsg',d.message,true);loadDashboard();}catch(err){msg('dashMsg',err.message);}};
+$('transferForm').onsubmit=async e=>{e.preventDefault();
+  try{const d=await api('transfer','POST',{toAccount:$('toAccount').value,amount:Number($('trAmount').value)});msg('dashMsg',d.message,true);loadDashboard();}catch(err){msg('dashMsg',err.message);}};
+</script>
 </body>
-
 </html>
