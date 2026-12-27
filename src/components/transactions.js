@@ -1,0 +1,1 @@
+window.BankTransactions={list:()=>window.BankApi.request('transactions'),transfer:(to,amount)=>window.BankApi.request('transfer',{method:'POST',body:{to,amount}}),deposit:amount=>window.BankApi.request('deposit',{method:'POST',body:{amount}}),withdraw:amount=>window.BankApi.request('withdraw',{method:'POST',body:{amount}})};
