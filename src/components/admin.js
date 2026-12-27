@@ -1,0 +1,1 @@
+window.BankAdmin={users:()=>window.BankApi.request('admin-users'),setStatus:(id,status)=>window.BankApi.request('admin-user-status',{method:'POST',body:{id,status}}),adjust:(id,amount)=>window.BankApi.request('admin-adjust',{method:'POST',body:{id,amount}})};
